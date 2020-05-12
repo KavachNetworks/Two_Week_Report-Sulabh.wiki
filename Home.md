@@ -7,19 +7,19 @@ In these two weeks I get to learn many things in which  some are new to me and s
 
 Here is my Detailed Report:
 
-Task:
+Task:- Featues of E-Commerce
 * I get to know features of various E-Commerce sites like Shopify , Magento , WooCommerce.
 * I have created a PPT and A Wiki  Page having all the Details of the features I get to learn.
 * Issue No- 6
 * Repository - https://github.com/KavachNetworks/RnD_Features_Of_ECommerce-Sulabh
 
-Task:
+Task:- StarUml and UML diagrams 
 * I have created UML diagrams i.e. Class Diagram and UseCase Diagram for the E-Commerce Site.
 * I have Created a Wiki page also which tells all the detail information about these diagrams.
 * Issue No -7
 * Repository -https://github.com/KavachNetworks/UML-Sulabh
 
-Task:
+Task:- Pencil and Wireframes
 * I get to learn Pencil which is a tool for creating Wireframes .
 * I have also created some sample wireframes for index page and home page of E-Commerce site.
 * Also I have created a Wiki page describing these sample  wireframes in Detail. 
